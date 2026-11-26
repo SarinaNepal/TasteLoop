@@ -1,7 +1,7 @@
 const mongoose=require('mongoose');
 
 function connectDB(){
-    mongoose.connect("mongodb://localhost:27017/tasteloop")
+    mongoose.connect(process.env.DB)
     .then(()=>{
         console.log("MongoDB Connected");
     })
